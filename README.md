@@ -39,7 +39,7 @@
 
 👉 Every project starts with a **free 30-minute meeting**: **[mk-tech.space/book](https://mk-tech.space/book/)** · all prices: [pricing.md](https://mk-tech.space/pricing.md)
 
-📂 Full catalogue in EN / UK / RU: **[MK-Tech repository](https://github.com/mikhayluk/mk-tech)**
+📂 Full catalogue in EN / UK / RU: **[MK-Tech repository](https://github.com/mikhayluk/mk-tech--github-)**
 
 ## 💾 Technology
 
