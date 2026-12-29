@@ -29,13 +29,15 @@
 | 🔍 | [Express AI audit & IT strategy](https://mk-tech.space/dt/) — process map, cost of manual work, 12-month roadmap with budget & KPIs | **€960**, 1 week, money-back guarantee |
 | 🧭 | [Digital Transformation Office on subscription](https://mk-tech.space/dt/#office) — a 6-role change team | from **€2,000/month** |
 | 🤖 | [AI integration](https://mk-tech.space/ai/) — RAG assistants, copilots, AI agents in ERP/CRM, document processing | €40/h |
-| 🏗 | [Data platforms](https://mk-tech.space/data/) — Microsoft Fabric, Databricks, DWH / Lakehouse | €25/h |
-| 📈 | [Power BI & management reporting](https://mk-tech.space/bi/) | €20/h |
+| 🏗 | [Data platforms](https://mk-tech.space/data/) — Microsoft Fabric, Databricks, DWH / Lakehouse | €45/h |
+| 📈 | [Power BI & management reporting](https://mk-tech.space/bi/) | €40/h |
 | 🧬 | [MDM — master data](https://mk-tech.space/mdm/) — golden record, 1C/BAS, ERP, CRM, Fabric | €35/h |
-| ⚙️ | [ERP & CRM](https://mk-tech.space/erp/) · [RPA & automation](https://mk-tech.space/rpa/) · [Custom software](https://mk-tech.space/dev/) | €30–35/h |
+| ⚙️ | [ERP & CRM](https://mk-tech.space/erp/) — vendor-neutral selection, implementation, migration from 1C/BAS | €50/h |
+| 🔁 | [RPA & automation](https://mk-tech.space/rpa/) — robots and AI agents for routine between systems | €35/h |
+| 💻 | [Custom software](https://mk-tech.space/dev/) — web apps, B2B portals, APIs, integrations | €55/h |
 | 🛡 | [IT security audit](https://mk-tech.space/sec/) — 120+ checks, ISO 27001 / NIS2 | **€1,999**, 2 weeks |
 | 📱 | [Business mobile apps iOS/Android](https://mk-tech.space/apps/) | **€1,299**, 2 weeks |
-| 🎓 | [Corporate training & 1:1 mentoring](https://mk-tech.space/edu/) — Power BI, Fabric, SQL, AI | €40/h · mentoring €60/h |
+| 🎓 | [Corporate training & 1:1 mentoring](https://mk-tech.space/edu/) — Power BI, Fabric, SQL, AI | €35/h · mentoring €60/h |
 
 👉 Every project starts with a **free 30-minute meeting**: **[mk-tech.space/book](https://mk-tech.space/book/)** · all prices: [pricing.md](https://mk-tech.space/pricing.md)
 
